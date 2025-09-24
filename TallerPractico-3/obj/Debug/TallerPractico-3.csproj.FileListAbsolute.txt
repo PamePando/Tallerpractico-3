@@ -1,0 +1,8 @@
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\bin\Debug\TallerPractico-3.exe.config
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\bin\Debug\TallerPractico-3.exe
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\bin\Debug\TallerPractico-3.pdb
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\obj\Debug\TallerPractico-3.csproj.AssemblyReference.cache
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\obj\Debug\TallerPractico-3.csproj.CoreCompileInputs.cache
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\obj\Debug\TallerPractico-3.exe
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\obj\Debug\TallerPractico-3.pdb
+C:\Users\pamep\source\repos\TallerPractico-3\TallerPractico-3\obj\Debug\TallerPractico-3.exe.config
